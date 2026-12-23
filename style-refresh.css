@@ -1,0 +1,35 @@
+/* Ruhis Fashion World premium blue-white theme */
+:root{--rfw-blue:#075fa5;--rfw-deep:#083653}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:"Noto Sans Bengali",Arial,sans-serif;background:#f7fbff;color:#17324d;line-height:1.7}
+header{background:rgba(255,255,255,.97);backdrop-filter:blur(12px);box-shadow:0 4px 22px #123b5810;border-bottom:1px solid #e8f1f7}
+.nav{max-width:1200px;padding:16px 22px}
+.logo{font-size:25px;color:var(--rfw-blue)}
+nav a{padding:9px 13px;border-radius:30px;transition:.2s}
+nav a:hover{background:#eaf5ff;color:var(--rfw-blue)}
+.hero{padding:76px 22px 82px;background:radial-gradient(circle at 85% 15%,#d9efff 0,transparent 33%),linear-gradient(125deg,#eaf6ff,#fff 58%,#f1f9ff)}
+.hero-in{max-width:1200px;gap:48px}
+.hero h1{font-size:clamp(36px,4.4vw,58px);line-height:1.25;color:#07558f}
+.hero p{max-width:590px;font-size:19px;line-height:1.95;color:#405c72}
+.btn,.add{background:linear-gradient(135deg,#0876c9,#075fa5);border-radius:999px;padding:14px 24px;box-shadow:0 8px 20px #0876c933;transition:transform .2s,box-shadow .2s}
+.btn:hover,.add:hover{transform:translateY(-2px);box-shadow:0 12px 25px #0876c944}
+.hero-card{border:8px solid #fff;border-radius:28px;padding:12px;box-shadow:0 24px 65px #075fa51c}
+.hero-card img{height:390px;border-radius:19px}
+section{max-width:1200px;padding:58px 22px}
+.title{margin-bottom:34px}
+.title h2{font-size:clamp(27px,3vw,36px)}
+.products{gap:24px}
+.card{border:1px solid #e3edf5;border-radius:20px;box-shadow:0 8px 28px #15324b0b;transition:transform .22s,box-shadow .22s}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 38px #15324b18}
+.card>img{height:330px}
+.card-body{padding:19px}
+.card h3{line-height:1.5}
+.price{font-size:23px}
+select,input,textarea{border:1px solid #d5e3ee;border-radius:11px;padding:12px;font:inherit}
+.about{border:1px solid #e3edf5;box-shadow:0 12px 35px #15324b0a;padding:34px;border-radius:22px}
+.contact{border-radius:24px;background:linear-gradient(135deg,#07558f,#0876c9);box-shadow:0 18px 42px #0876c92b}
+.cart{background:linear-gradient(135deg,#075fa5,#0876c9);padding:15px 22px;box-shadow:0 10px 28px #075fa555}
+.box{border-radius:22px;box-shadow:0 20px 60px #0003}
+footer{background:#082d49;padding:32px 18px}
+@media(max-width:800px){.nav{align-items:flex-start;gap:12px;flex-direction:column}nav{display:flex;flex-wrap:wrap;gap:4px}nav a{margin:0;font-size:14px;padding:7px 10px}.hero{padding:52px 18px}.hero-in{grid-template-columns:1fr;gap:30px}.hero-card{max-width:560px;margin:auto}.hero-card img{height:320px}.products{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.logo{font-size:22px}.hero h1{font-size:34px}.hero p{font-size:16px}section{padding:42px 15px}.products{grid-template-columns:1fr 1fr;gap:12px}.card>img{height:205px}.card-body{padding:12px}.card h3{font-size:15px}.price{font-size:18px}.add{padding:11px 8px;font-size:13px}.hero-card img{height:250px}}
